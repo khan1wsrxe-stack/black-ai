@@ -1,0 +1,8 @@
+{
+  "name": "Remix JARVIS",
+  "description": "AI System Controller \u0026 Assistant with voice control (English \u0026 Urdu), system diagnostics, device controls, arc reactor visualizer, and intelligent responses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
